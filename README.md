@@ -6,10 +6,7 @@ A production-ready Medical Question Answering chatbot built with **Retrieval Aug
 
 ---
 
-## 🚀 Live Demo
 
-- **Frontend:** https://your-frontend.onrender.com
-- **Backend API:** https://your-backend.onrender.com/docs
 
 ---
 
@@ -59,7 +56,7 @@ Answer → User
 | Docker | Containerization |
 | Docker Compose | Multi-container orchestration |
 | DockerHub | Image registry |
-| Render.com | Cloud deployment |
+
 
 ---
 
